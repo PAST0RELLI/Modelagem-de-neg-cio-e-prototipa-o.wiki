@@ -45,7 +45,7 @@ funcionários.
 -Suporte: O aplicativo deve oferecer suporte técnico de qualidade aos usuários.              
 
 Modelo de Caso de Uso:
-![](file:///C:/Users/gabri/Downloads/TG1.jpg)
+<img src="(file:///C:/Users/gabri/Downloads/TG1.jpg)" alt="Caso de uso">
 
 =>Descrição resumida dos casos de uso:
 -Criar conta: O usuário cria uma conta no aplicativo e define um perfil com suas informações pessoais.           
