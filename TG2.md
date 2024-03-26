@@ -1,4 +1,4 @@
-![](file:///C:/Users/gabri/Downloads/TG2.jpg)
+<img src="(file:///C:/Users/gabri/Downloads/TG2.jpg)" alt="Modelo de dominio">
 
 
 =>Regras de Negócio                   
