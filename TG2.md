@@ -1,5 +1,5 @@
-<img src="(file:///C:/Users/gabri/Downloads/TG2.jpg)" alt="Modelo de dominio">
 
+![Captura de tela 2024-04-09 134409](https://github.com/PAST0RELLI/Modelagem-de-neg-cio-e-prototipa-o/assets/126430809/ceb4bdd5-45e1-4205-b536-2f025cfdd9db)
 
 =>Regras de Negócio                   
 - R1: Um usuário deve ter no mínimo uma senha cadastrada.                  
