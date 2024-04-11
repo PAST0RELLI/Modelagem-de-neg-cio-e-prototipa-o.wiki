@@ -42,6 +42,7 @@ Botão "Adicionar nova senha"
 Barra de pesquisa                             
 Filtros por categoria (opcional)                          
 Objetivo: Visualização e gerenciamento das senhas.             
+![Sem título](https://github.com/PAST0RELLI/Modelagem-de-neg-cio-e-prototipa-o/assets/126430809/7207be3b-6e02-41b4-879c-bbaa41e40b1e)
 
 Tela 3: Adicionar Senha                
 Elementos:                          
