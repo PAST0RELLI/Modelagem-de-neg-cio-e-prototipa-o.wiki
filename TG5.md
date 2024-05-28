@@ -1,11 +1,49 @@
 ## Componentes do sistema:
-![image](https://github.com/PAST0RELLI/Modelagem-de-neg-cio-e-prototipa-o/assets/126430809/7d1a5331-9ac2-4c7e-a4d0-06e49719e2d1)
+![image](https://github.com/PAST0RELLI/Modelagem-de-neg-cio-e-prototipa-o/assets/126430809/882f03eb-365d-406b-8a3b-61ee98c632c7)
 
 ***
- ## Descreva o motivo de um componente estar conectado a outro:
+ #  Descreva o motivo de um componente estar conectado a outro:
 
-1. Interface de Usuário: Responsável pela interação com o usuário, incluindo as telas de login, gerenciamento de senhas, monitoramento de violações e gerenciamento de categorias.
+*  ### AppCliente:
+  Interface:  IAPIBackend                                                                                                                           
+  Motivo da Conexão: O AppCliente precisa se comunicar com o API Backend para realizar operações como login, armazenamento de senhas, geração de senhas fortes, etc. A interface IAPIBackend define os serviços que o API Backend oferece ao AppCliente.
 
-2. Servidor de Aplicação: Responsável por fornecer os serviços centrais do sistema, como autenticação de usuários e gestão de dados. Este componente pode conter várias funcionalidades e serviços essenciais para o funcionamento do sistema.
+*  ###   API Backend:
 
-3. Banco de Dados: Responsável pelo armazenamento seguro e persistente de todos os dados do sistema, incluindo informações de usuários, senhas, categorias e qualquer outro dado relevante.
+ Interface: IAPIBackend                                                                                                                                    
+ Motivo da Conexão: O API Backend implementa a interface IAPIBackend, fornecendo os serviços que o AppCliente consome.                                   
+ Interfaces Utilizadas: IGerenciamentoDeSenhas, IAutenticacao, IBancoDeDados, IMonitoramentoDeSeguranca .
+
+* ###   IGerenciamentoDeSenhas:                                                                                                                       
+ Para operações de gerenciamento de senhas (armazenar, recuperar, excluir senhas).                                            
+ IAutenticacao: Para autenticar e autorizar usuários.                                                                
+ IBancoDeDados: Para armazenar e recuperar dados persistentes, como senhas e informações de usuários.                                             
+ IMonitoramentoDeSeguranca: Para monitorar violações de dados e alertar usuários.                          
+
+*  ### Gerenciamento de Senhas:
+Interface: IGerenciamentoDeSenhas                                                                                                         
+Motivo da Conexão: Implementa a interface IGerenciamentoDeSenhas para fornecer serviços de gerenciamento de senhas ao API Backend.                          
+Interface Utilizada: ICriptografia                                                                                                      
+Motivo da Conexão: Para criptografar senhas antes de armazená-las e descriptografá-las quando necessário.                                                     
+
+*  ### Autenticação e Autorização:
+Interface: IAutenticacao                                                                           
+Motivo da Conexão: Implementa a interface IAutenticacao para fornecer serviços de autenticação e autorização ao API Backend.                               
+Interface Utilizada: ICriptografia                                                                                         
+Motivo da Conexão: Para criptografar dados sensíveis durante o processo de autenticação.                                                               
+
+*  ### Criptografia:
+Interface: ICriptografia                                                                                                                            
+Motivo da Conexão: Implementa a interface ICriptografia para fornecer serviços de criptografia ao Gerenciamento de Senhas e ao Autenticação e Autorização.                            
+
+*  ### Banco de Dados:
+Interface: IBancoDeDados
+Motivo da Conexão: Implementa a interface IBancoDeDados para fornecer serviços de armazenamento e recuperação de dados persistentes ao API Backend.
+
+*  ### Monitoramento de Segurança:
+Interface: IMonitoramentoDeSeguranca                                                                                                           
+Motivo da Conexão: Implementa a interface IMonitoramentoDeSeguranca para fornecer serviços de monitoramento de segurança e alertas de violações de dados ao API Backend.
+
+*  ### Extensão de Navegador:
+Interface: IAPIBackend                                                                                                                   
+Motivo da Conexão: A Extensão de Navegador utiliza a interface IAPIBackend para acessar os serviços fornecidos pelo API Backend, como autopreenchimento de logins e recuperação de senhas.
